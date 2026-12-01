@@ -99,7 +99,7 @@ p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,nit_enti
 p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,departamento_entidad,Departamento Entidad,text,Departamento en el cual está registrada la entidad																				
 p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,ciudad_entidad,Ciudad Entidad,text,Ciudad en la cual está registrada la entidad																				
 p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,ordenentidad,OrdenEntidad,text,"Orden de la Entidad (Nacional, Regional)																				"
-p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,codigo_pci,Entidad Centralizada,text,Identifica si la entidad es o no centralizada														
+p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,entidad_centralizada,Entidad Centralizada,text,Indica si la entidad es o no centralizada
 p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,id_del_proceso,ID del Proceso,text,"Identificador Único del Proceso, valor generado por la plataforma																				"
 p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,referencia_del_proceso,Referencia del Proceso,text,"Identificador del Proceso, valor generado por la Entidad																				"
 p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,ppi,PCI,text,Codigo de Unidad - Sub Unidad Contratación																																							
@@ -114,6 +114,7 @@ p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,fecha_de
 p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,fecha_de_publicacion,Fecha de Publicacion (Manifestacion de Interes),calendar_date,"Fecha de publicación, dentro del proceso, de la fase de Manifestación de Interés"
 p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,fecha_de_publicacion_fase_2,Fecha de Publicacion (Fase Borrador),calendar_date,"Fecha de publicación, dentro del proceso, de la fase Borrador"
 p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,fecha_de_publicacion_fase_3,Fecha de Publicacion (Fase Seleccion),calendar_date,"Fecha de publicación, dentro del proceso, de la fase Selección"
+p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,id_contrato,ID Contrato,text,ID del contrato electrónico
 p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,precio_base,Precio Base,number,"Precio Base, proyectado, del proceso de Compra"
 p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,modalidad_de_contratacion,Modalidad de Contratacion,text,Modalidad de selección bajo la cual se desarrolla el proceso de Compra
 p6dx-8zbt,SECOP II - Procesos de Contratación,Gobierno y Transparencia,justificaci_n_modalidad_de,Justificación Modalidad de Contratación,text,"En caso de requerirse, Justificación para la modalidad de selección elegida para el proceso de compra"
@@ -515,7 +516,7 @@ ykxr-xynr,Cifras de Víctimas Municipal,Seguridad y Defensa,per_decla,PER_DECLA,
 ykxr-xynr,Cifras de Víctimas Municipal,Seguridad y Defensa,per_ubic,PER_UBIC,number,Número de Victimas por Ubicación
 ykxr-xynr,Cifras de Víctimas Municipal,Seguridad y Defensa,per_sa,PER_SA,number,Número de Victimas por Ubicación y Sujetos a Atención
 ykxr-xynr,Cifras de Víctimas Municipal,Seguridad y Defensa,eventos,EVENTOS,number,Número de eventos registrados
-dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,proceso_anonimizado,PROCESO ANONIMIZADO,text,"Identificador único del proceso en el Sistema de Información SPOA. El anonimizado consiste en un parámetro técnico irreversible, mediante el cual se ocultan los datos de identificación, impidiendo la individualización del mismo. Esta variable puede ser utilizada para realizar cruces entre los difere"
+dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,proceso_anonimizado,PROCESO ANONIMIZADO,text,"Identificador único del proceso en el sistema de información SPOA. El anonimizado consiste en un parámetro técnico irreversible, mediante el cual se ocultan los datos de identificación, impidiendo la individualización del mismo. Esta variable puede ser utilizada para realizar cruces entre los difere"
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,proceso_conexado,PROCESO CONEXADO,text,"Relación procesal regulada por el artículo 51 del Código de Procedimiento Penal que faculta llevar bajo una misma cuerda procesal diferentes hechos o sujetos. Estadísticamente, esta variable indica que este proceso fue fusionado a otro proceso, también se le denomina caso_hijo."
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,proceso_con_conexidad,PROCESO CON CONEXIDAD,text,"Relación procesal regulada por el artículo 51 del Código de Procedimiento Penal que faculta llevar bajo una misma cuerda procesal diferentes hechos o sujetos. Estadísticamente, esta variable indica que este proceso recibe la información de otros procesos, también se le denomina caso_padre."
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,es_ruptura,ES RUPTURA,text,"Evento jurídico regulado por el artículo 53 del Código de Procedimiento Penal en el cual se fractura la unidad procesal, obligando a tramitar los hechos o sujetos en expedientes separados. Lo que genera un nuevo proceso sobre los mismos hechos ocurridos"
@@ -525,22 +526,22 @@ dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,ley,LEY,text,"La ley penal
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,tipo_noticia,TIPO NOTICIA,text,"Fuente por la que se da inicio a una investigación penal. Estadísticamente, estas son sus variables: Denuncia, Petición Especial, Compulsación de Copias, De Oficio, Actos Urgentes, Asistencia Judicial o Querella."
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,procedimiento_abreviado,PROCEDIMIENTO ABREVIADO,text,"Mecanismo simplificado de juzgamiento penal de carácter ágil y expedito, regulado por la Ley 1826 de 2017 para conductas delictivas de alta frecuencia y menor complejidad punible."
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,pais_hecho,PAIS HECHO,text,Territorio colombiano donde se presumen ocurrieron los hechos delictivos.
-dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,departamento_hecho,DEPARTAMENTO HECHO,text,Departamento colombiano donde se presume ocurrieron los hechos delictivos.
-dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,municipio_hecho,MUNICIPIO HECHO,text,Municipio colombiano donde se presume ocurrieron los hechos delictivos.
-dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,cod_dane_hecho,CODIGO DANE HECHO,text,Código DANE en donde se presume ocurrieron los hechos delictivos.
+dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,departamento_hecho,DEPARTAMENTO HECHO,text,Departamento colombiano donde presuntamente ocurrieron los hechos delictivos de los que tuvo conocimiento la FGN.
+dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,municipio_hecho,MUNICIPIO HECHO,text,Municipio colombiano donde presuntamente ocurrieron los hechos delictivos de los que tuvo conocimiento la FGN.
+dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,cod_dane_hecho,CODIGO DANE HECHO,text,Código DANE en donde presuntamente ocurrieron los hechos delictivos de los que tuvo conocimiento la FGN.
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,dir_hecho_rural_urbana,ZONA RURAL URBANA,text,"Área geográfica donde se presume ocurrieron los hechos delictivos, clasificada como urbana o rural."
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,seccional,DEPENDENCIA,text,Dependencia de la FGN en donde se encuentra asignada la noticia criminal.
-dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,a_o_hecho,AÑO HECHO,text,"Año en el que se presume, ocurrieron los sucesos que configuran la presunta conducta punible."
+dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,a_o_hecho,AÑO HECHO,text,Año en el que se cometieron los sucesos que configuraron la presunta conducta punible.
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,mes_hecho,MES HECHO,text,"Mes en el que se presume, ocurrieron los sucesos que configuran la presunta conducta punible."
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,trimestre_hecho,TRIMESTRE HECHO,text,"Trimestre en el que se presume, ocurrieron los sucesos que configuran la presunta conducta punible."
-dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,a_o_creacion_proceso,AÑO CREACION PROCESO,text,Año en el que se registró el proceso en el Sistema de información.
-dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,mes_creacion_proceso,MES CREACION PROCESO,text,Mes en el que se registró el proceso en el Sistema de información.
-dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,trimestre_creacion,TRIMESTRE CREACION,text,Trimestre en el que se registró el proceso en el Sistema de información.
+dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,a_o_creacion_proceso,AÑO CREACION PROCESO,text,Año en el que se registró el ingreso del proceso en el SPOA.
+dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,mes_creacion_proceso,MES CREACION PROCESO,text,Mes en el que se registró el ingreso del proceso en el SPOA.
+dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,trimestre_creacion_proceso,TRIMESTRE CREACION PROCESO,text,Trimestre en el que se registró el ingreso del proceso en el Sistema de información. SPOA.
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,tipo_delito,TIPO DELITO,text,Variable que indica como está registrado el delito: (reparto o concurso). Delito Reparto corresponde a la conducta punible matriz o de mayor gravedad en la apertura del caso. Delito Concurso refiere a las conductas adicionales o concomitantes vinculadas bajo la misma investigación procesal.
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,deli_id,ID DELITO,text,Identificador único del delito dentro del sistema de información SPOA.
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,delito,DELITO,text,Conducta especifica prohibida y penalizada por la Ley.
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,titulo_delito,TITULO DELITO,text,Agrupación máxima que clasifica los delitos según el bien jurídico protegido.
-dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,capitulo_delito,CAPITULO DELITO,text,Subcategoría que organiza los tipos penales específicos dentro de un mismo título.
+dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,capitulo_delito,CAPITULO DELITO,text,Subcategoría que organiza los tipos penales (delitos) específicos dentro de un mismo capítulo del Código Penal.
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,grado_delito,GRADO DELITO,text,"Variable que informa si el delito es clasificado como: Agravado, Ninguno, Sin información, Tentativa, Tentativa / Agravado."
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,delito_querellable,DELITO QUERELLABLE,text,"Variable que identifica los delitos querellables. Los valores se establecen en ""Si"" o en ""No"", según corresponda con el Código de Procedimiento Penal."
 dbdv-iihs,Procesos Fiscalía - V3,Seguridad y Defensa,fecha_corte_datos,FECHA CORTE DATOS,text,Variable que informa la fecha en formato (dd/mm/aaaa) de corte de los datos. Los datos tendrán un corte mensual.

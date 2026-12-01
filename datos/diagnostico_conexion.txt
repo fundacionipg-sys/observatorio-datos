@@ -8,4 +8,4 @@ SIN token: https://www.datos.gov.co/api/views/jbjy-vk9h.json -> 200
   "averageRating" : 0,
   "category" : "
 SIN token: https://www.datos.gov.co/resource/jbjy-vk9h.json?$limit=1 -> 200
-[{"nombre_entidad":"ALCALDÍA MUNICIPAL DE SOPO","nit_entidad":"899999468","departamento":"Cundinamarca","ciudad":"Sopó","localizaci_n":"Colombia,  Cundinamarca ,  Sopó","orden":"Territorial","sector":"No aplica/No pertenece","rama":"Ejecutivo","entidad_centralizada":"Centralizada","proceso_de_com
+[{"nombre_entidad":"INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA","nit_entidad":"890980134","departamento":"Antioquia","ciudad":"Medellín","localizaci_n":"Colombia,  Antioquia ,  Medellín","orden":"Territorial","sector":"Educación Nacional","rama":"Ejecutivo","entidad_centralizada":"Cent
