@@ -8,4 +8,4 @@ SIN token: https://www.datos.gov.co/api/views/jbjy-vk9h.json -> 200
   "averageRating" : 0,
   "category" : "
 SIN token: https://www.datos.gov.co/resource/jbjy-vk9h.json?$limit=1 -> 200
-[{"nombre_entidad":"INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA","nit_entidad":"890980134","departamento":"Antioquia","ciudad":"Medellín","localizaci_n":"Colombia,  Antioquia ,  Medellín","orden":"Territorial","sector":"Educación Nacional","rama":"Ejecutivo","entidad_centralizada":"Cent
+[{"nombre_entidad":"Universidad del Atlántico","nit_entidad":"890102257","departamento":"Atlántico","ciudad":"Puerto Colombia","localizaci_n":"Colombia,  Atlántico ,  Puerto Colombia","orden":"Territorial","sector":"Educación Nacional","rama":"Corporación Autónoma","entidad_centralizada":"Cent
